@@ -1,63 +1,123 @@
 # Deciorva — Installation and Judge Testing Instructions
 
-**Pre-publication review copy.** An independent test installation through the final Sharing link has **not yet been completed**. These instructions describe the intended user journey and must be matched to the final live UI and permissions before submission.
+**Tested release:** production 2.1.0  
+**Independent acceptance completed:** 2 December 2026
 
-## Three-minute quick start (provisional until independent installation)
+A separate account, with no Deciorva developer-contributor role, installed the production app on its own Atlassian site through the Sharing link. First-run initialization, the scenario below, saved-version retrieval in Jira, the Deciorva Rovo agent, and all four external MCP reads passed. These results cover that tested installation and workflow; client availability and permissions on your site still apply.
 
-1. A site administrator opens the official Deciorva Sharing link and installs it on a judge-owned Atlassian site. The URL and exact consent screens will be added after the independent install test.
-2. Open Deciorva through the installed Jira application entry point (exact menu label to be confirmed on the judge-like site). Use the example below with **10 planning days and 6 synthetic resource units**.
-3. Move the deadline to **5 days** and inspect why standard handoff becomes infeasible while parallel review can remain feasible. Save the decision and note the resulting version identifier.
-4. If your site/client supports it, retrieve that exact version through the read-only Rovo/MCP entry points. Do not use developer credentials or modify Jira/Confluence business records.
+## Install on your own site
 
-**Before final publication:** replace provisional link/menu references using the actual Sharing-link installation and screenshots; no new-site test outcome is claimed here.
+[Install Deciorva through the official Forge Sharing link](https://developer.atlassian.com/console/install/ad2f191b-2c9e-4ed7-88f8-9e6ba5a22864?signature=AYABeIohrGIptBLazFPfOPWa%2FKwAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBxLjCBWGB2ykUWizNSNTieQAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDPqh17N8pVVKuIWQfwIBEIA7cxEUxBx5vlozOONrNysc4rPyxs%2BL9YMOfyg5TZQQnYjy6JiEL9%2BNGkToXwThanochqyS6PRmqfvTVzsAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgHQDnGKU8pfwDude%2FNo8a1%2FAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMf5TAfSPU4gVIuTc8AgEQgDt8O3XdpMXJIGLn%2BN5xnGx3Ba1ZjbBhX4cRj5XGFZOU2IlJ%2BCR24Nyjmf2vE9y0YSk%2B4n4g06UhzygILwAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAUDEf%2B6ckd0sO%2F87TB9Xv84AAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAzr4Zb0Jp0d7gdQHZUCARCAO5T6mZk0WhzIum06heY8CvFuALBREC1Olra9GmwyS2wKnDQinmTKKnI13zP6STLYZ%2BD%2FjBTi4LzDJgLqAgAAAAAMAAAQAAAAAAAAAAAAAAAAAEf7wJtJ2mt7oP0Cu36nKd7%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADKUoDkFapNLaUA6VcXTCDckv%2BfVKjSA8Pt3mQQXkT9%2FwVmaQmWOq1eBKfllaNwe06nUW%2F%2BMvaiRkVlcHdTdqILKsGo%3D&product=jira&product=confluence)
 
-## Requirements
+1. Sign in with an account authorized to install apps on your Atlassian Cloud test site. The verified installation used a site with **both Jira and Confluence**.
+2. Open the link, select your site, include **Jira and Confluence**, and choose **Install**. Confirm **Installation successful** for both products.
+3. Open **Deciorva** from Jira's installed apps. In the tested Chinese-language Jira navigation, the path was **应用 → 您的应用 → Deciorva** (Apps → Your apps → Deciorva). Navigation wording can vary by language; the Deciorva controls below were displayed in English.
+4. A fresh installation opens the **Demo case** with **10 planning days**, **6 synthetic resource units**, and no saved discussion history. The selected default is **Standard handoff**.
 
-- An Atlassian Cloud test site with an eligible Jira installation and an account authorized to install Forge apps.
-- A Forge Sharing installation link supplied with the submitted application. **No link is published in this draft.**
-- Rovo and an authorized external Atlassian MCP client are optional for the corresponding cross-entry checks, depending on the capabilities available in the judge's Atlassian environment.
+You do not need the author's development account, developer-contributor access, Forge CLI, or a private API token. Use your own site and account. Rovo access and an OAuth-capable external MCP client are needed only for the corresponding continuation checks.
 
-No developer-only Forge CLI installation, access to the author's development site, or author-supplied private API token should be required for the judge to install the app.
+The contest app reads permitted Jira/Confluence business context and can save its own decision versions. It does not write business changes to Jira or Confluence. The default Demo uses synthetic inputs and does not require you to enter confidential site records.
 
-## Intended setup
+## Review a decision as conditions change
 
-1. As a site/app administrator, open the **final Sharing installation link** provided in the Codegeist submission.
-2. Select the judge-owned Atlassian site, review the requested scopes, and complete the Atlassian installation/consent flow.
-3. Open Deciorva through its installed Jira entry point. Confirm that the workspace loads and can initialize without pre-populated decision data.
-4. Follow any on-screen instructions to choose permitted read-only source context or enter the explicitly illustrative scenario. Do **not** paste credentials or sensitive business records.
-5. Confirm that the app can save and retrieve its own decision version. Atlassian issues and Confluence pages should not be modified by this exercise.
+The built-in example compares:
 
-**Validation gate:** The exact menu entry labels, route to the decision screen, consent behavior, optional setup, and first-run state must be verified in the new independent Demo site before this draft is used as a final judge guide.
-
-## Core what-if scenario
-
-Use a single illustrative delivery goal with these estimated alternatives:
-
-| Option | Duration | Resource demand |
+| Option | Estimated duration | Resource demand |
 | --- | ---: | ---: |
 | Standard handoff | 8 planning days | 3 synthetic units |
 | Parallel review | 4 planning days | 5 synthetic units |
 | Specialist support | 2 planning days | 8 synthetic units |
 
-1. With a **10-day deadline** and **6 units of available capacity**, inspect the comparison. Standard handoff should be feasible and preferable under the default rule of minimizing resource demand after meeting hard constraints.
-2. Change only the deadline to **5 days**. Standard handoff should fail the deadline constraint; parallel review should be feasible, with an explanation of the changed condition.
-3. Change the deadline to **3 days** at the same capacity. No listed approach should be feasible; inspect any bounded recovery suggestions and their stated assumptions.
-4. Withdraw capacity evidence, where the UI supports it. Options depending on an unknown capacity must be distinguished from options that are demonstrably infeasible.
-5. Save the decision, note its exact version/identifier, and retrieve it in the same installed environment. Confirm that the retrieved input and explanation match the saved version rather than an older or unrelated scenario.
+1. **Start at 10 days / 6 units.** Standard and Parallel are feasible. The default preference selects Standard after satisfying hard constraints.
+2. Select **02 Deadline brought forward · 5 days**. Standard now misses the deadline; Parallel is the only feasible option. Inspect the explanation of the changed deadline. Choose **Save this discussion** and retain its complete saved reference. This is the earlier version you will retrieve.
+3. Select **03 Three days · compare recovery choices**. At 3 days / 6 units, none of the three options is feasible. Review the two bounded recovery choices below, then choose **Save this discussion** again to create a later version.
+4. Refresh the page and select the **earlier, 5-day version** in history. In the fresh-install test it was labeled **Demo · version 1**. Confirm 5 days / 6 units and Parallel, even though a later 3-day version exists. If your installation already has history, use the actual reference saved in step 2 rather than assuming its number is 1.
+5. With that earlier version selected, use **Copy Rovo continuation prompt** or **Copy MCP continuation prompt**. **Technical details** can be used to inspect the complete saved reference and fingerprint.
 
-**Important:** Planning days and synthetic resource units are illustrative numbers, not real staff counts, dollars, calendar dates, verified Jira facts, or measured business benefits.
+**Use the complete reference generated in your own installation.** A reference from the author's site is not your test record. Asking for “the latest version” does not test retrieval of the earlier saved version.
 
-## Optional cross-entry continuation
+### Recovery choices and their costs
 
-Where the installed release exposes Deciorva through Rovo or an Atlassian MCP client, use the app's documented read-only retrieval tools to request the **exact saved decision version**. Compare the returned identifier, declared inputs, and reasoning with the UI. Do not ask an assistant to approve or write changes. Do not assume a generic Rovo assistant can access Deciorva without the actual app integration and appropriate authorization.
+| Adjustment from 3 days / 6 available units | Recovered option | Estimated work |
+| --- | --- | --- |
+| Add 1 planning day: deadline 3 → 4 | Parallel review | 4 days; demand remains 5 units |
+| Add 2 available units: capacity 6 → 8 | Specialist support | 2 days; demand is 8 units |
 
-The read-only MCP contract includes `getContext`, `comparePlans`, `getPlan`, and `getAudit`. Tool discovery, authorization, exact invocation syntax, and expected results still require live validation on the independent installation; those steps will be supplied from the actual run, not inferred from local tests.
+Adding **2 available capacity units** is different from the change in strategy demand. Relative to Parallel, Specialist changes estimated demand **5 → 8** (3 more units) and duration **4 → 2** days.
 
-## Expected limits
+These are conditional planning suggestions within declared bounds, not actions performed in Jira. Days, resource units and other scenario values are synthetic estimates, not staff counts, money or measured customer outcomes.
 
-- User-entered synthetic values remain estimates; they do not become verified Atlassian facts.
-- Jira/Confluence business-source access is read-only in this contest edition; there is no automated business execution or Jira write-back test.
-- Decisions must remain scoped to their authorized installation and users; do not use the developer's site or credentials to make a judge scenario appear to work.
-- If installation, Rovo continuation, or MCP discovery fails, record the actual observed behavior; do not claim the corresponding acceptance step passed.
+### Optional: distinguish unknown evidence from a known violation
 
-**Before publication:** replace all provisional navigation and link references with the verified live steps and supported Rovo/MCP instructions. No install-link test result is claimed by this document.
+After preserving your two saved versions, use the **Capacity evidence withdrawn** preset without saving over the exercise. This preset uses a **5-day deadline** and unknown capacity. Standard still has a proven deadline violation; Parallel and Specialist cannot be confirmed feasible while their capacity condition is unknown. An unknown input is not treated as zero.
+
+You can also click **Withdraw capacity basis** manually at 3 days, as shown in the demo video.
+
+Return to the earlier saved 5-day version before using its continuation prompts. A new unsaved what-if analysis is separate from that saved version.
+
+## Continue the same version in Rovo
+
+1. Open Rovo Chat from your Jira site and select the **Deciorva** agent. The tested Jira launcher was labeled **询问 Rovo** (“Ask Rovo”).
+2. Paste the **Copy Rovo continuation prompt** text from the earlier saved version, or explicitly ask the Deciorva agent to read that complete reference.
+3. Confirm that the answer corresponds to your saved 5-day / 6-unit version, with **Parallel review**, estimated **4 days** and **5 units**.
+4. For a precise check, inspect **Debug response → Deciorva getPlan** where that interface is available. Compare the tool Input and Output with the UI: complete reference, fingerprint, saved revision, saved time and scenario contents.
+
+Select the actual Deciorva integration; a generic assistant is not a substitute. Do not request approval or business execution.
+
+## Continue through external Atlassian MCP
+
+### 1. Enable the app's external tools
+
+An administrator must enable external tools for the app installation. In Atlassian Administration, find the target site's **connected apps**, select **Deciorva**, and open its app details.
+
+The verified controls were:
+
+**TOOLS → Expose tools to MCP-compatible apps → Enable tools → Enable**
+
+Confirm **Enabled**. If it is already enabled, continue; there is no need to toggle it or reinstall. This release exposes the four Deciorva read-only tools listed below.
+
+### 2. Connect and authorize your client
+
+Use this **Deciorva-specific endpoint**:
+
+    https://mcp.atlassian.com/forge/ad2f191b-2c9e-4ed7-88f8-9e6ba5a22864
+
+The independent test used **Codex CLI 0.172.0** with the following explicitly requested OAuth scopes. This is a verified client configuration example; other clients may present configuration differently.
+
+    [mcp_servers.deciorva]
+    url = "https://mcp.atlassian.com/forge/ad2f191b-2c9e-4ed7-88f8-9e6ba5a22864"
+    scopes = ["read:jira-work", "read:page:confluence", "read:space:confluence", "read:me", "read:account", "offline_access"]
+
+The example uses **deciorva** as a local server name. Add the server entry using your client's supported configuration mechanism, then start its normal OAuth login for that server. Do not replace unrelated client settings or credentials. For the tested Codex CLI, the login command is:
+
+    codex mcp login deciorva
+
+The three product scopes are business reads. The two identity scopes and offline_access support identity/session handling; they do not authorize Jira/Confluence business writes. This six-scope combination was verified together, without testing each scope's individual necessity.
+
+On the official consent page, confirm your account and **your own site**. The tested page said **Codex is requesting access to Deciorva** and displayed **Read and Search**. The client request must match the limited scope set; the page's broad labels alone are not a full scope listing. If your client instead requests business **Write**, cancel and correct its supported scope configuration before continuing.
+
+After consent, the successful test returned **Authentication complete. You may close this window.** The client reported login success and discovered four tools. OAuth/session details may differ in other supported clients; use their normal flow for this same endpoint.
+
+### 3. Run the four read-only tools
+
+Use the names and schema discovered by your client; it may add a prefix. The actual Deciorva tool names in the independent test were:
+
+| Tool | Input | Expected result |
+| --- | --- | --- |
+| deciorva-get-context | {"mode":"DEMO"} | Your installation's context and visible history. The default unsaved example does not have to equal your selected saved version. |
+| deciorva-compare-plans | {"mode":"DEMO","aDeadline":5,"aCapacity":6,"bDeadline":3,"bCapacity":6} | At 5/6, Parallel is the only feasible option; at 3/6, all three are infeasible. This is an unsaved hypothetical comparison. |
+| deciorva-get-plan | {"planId":"<YOUR_COMPLETE_EARLIER_SAVED_REFERENCE>"} | The precise earlier version, including 5/6 and Parallel. Replace the placeholder with your own full reference. |
+| deciorva-get-audit | {"planId":"<YOUR_COMPLETE_EARLIER_SAVED_REFERENCE>"} | Discussion history associated with that same version; not a business-execution audit. |
+
+For the last two tools, use the same complete reference copied from your earlier saved version. Compare its reference, fingerprint, revision, saved time and content with Jira and Rovo. Tool discovery alone is not a successful read.
+
+## Expected boundaries and troubleshooting
+
+- This exercise saves Deciorva discussion versions only. It does not approve or execute business changes.
+- Synthetic estimates remain estimates. Rovo/MCP readability does not turn them into verified organizational facts.
+- The verified installation used an administrator account independent of the app's developers. Ordinary non-administrator access was not separately tested.
+- Rovo and external MCP availability depend on your site's services, permissions and client configuration.
+- If the OAuth site list is empty, check that Deciorva is installed on that site and its external tools are Enabled. If consent fails, inspect the requested scopes through your client's supported mechanism; do not accept business Write as a workaround.
+- If the workspace remains unavailable or a tool cannot read your reference, preserve the non-sensitive message and contact support. Do not repeatedly reinstall, use another site's saved record, or send tokens.
+
+[Support](SUPPORT.md) · [Privacy policy](PRIVACY.md)

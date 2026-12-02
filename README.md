@@ -41,15 +41,17 @@ These figures are **editable synthetic estimates**. They are not real staffing l
 ## Atlassian context and responsible use
 
 - **Jira and Confluence:** use permitted, selected source context for review. In the contest edition, business-source operations are read-only: the app does not automatically approve work or write business changes back to Jira or Confluence.
-- **Rovo and external Atlassian MCP:** designed to help authorized users continue review of an identified saved decision version instead of transcribing a separate answer. The current read-only MCP contract exposes `getContext`, `comparePlans`, `getPlan`, and `getAudit`. Actual external discovery and cross-entry continuation must still be verified through the independent Sharing installation; availability depends on the release, permissions, and client.
+- **Rovo and external Atlassian MCP:** authorized users can continue reviewing a saved decision version. In an independent production 2.1.0 installation, the Jira UI, Deciorva Rovo agent and external MCP client retrieved the same earlier version while a later version also existed. All four read-only MCP tools—`getContext`, `comparePlans`, `getPlan` and `getAudit`—were called successfully. Availability still depends on site services, permissions and client configuration.
 - **Facts versus assumptions:** user-entered estimates and scenario inputs are labeled as such. A title, summary, or an AI-generated explanation cannot prove an unprovided deadline, capacity, legal requirement, or owner.
 - **Human authority:** decision review and in-app version saving are not permission to execute changes in a customer's systems.
 
 ## Installation and testing
 
-A Forge production build has been deployed, but a **public installation link and independent new-site installation have not yet been verified**. The tested Sharing link and exact installation instructions will be supplied after the independent check. Judges will not be asked to use the developer CLI, development account, or private API tokens.
+**Production 2.1.0 passed independent installation and core-workflow acceptance on 2 December 2026.** A separate account, with no app developer-contributor role, installed Deciorva on its own Jira and Confluence site through the official Forge Sharing link. First-run initialization, dynamic reassessment, two saved versions, and exact-version continuation through Jira, Rovo and external MCP were verified.
 
-See [Testing instructions](TESTING_INSTRUCTIONS.md) for the example scenario; final click-by-click instructions depend on the independent installation check.
+[Install Deciorva](https://developer.atlassian.com/console/install/ad2f191b-2c9e-4ed7-88f8-9e6ba5a22864?signature=AYABeIohrGIptBLazFPfOPWa%2FKwAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBxLjCBWGB2ykUWizNSNTieQAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDPqh17N8pVVKuIWQfwIBEIA7cxEUxBx5vlozOONrNysc4rPyxs%2BL9YMOfyg5TZQQnYjy6JiEL9%2BNGkToXwThanochqyS6PRmqfvTVzsAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgHQDnGKU8pfwDude%2FNo8a1%2FAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMf5TAfSPU4gVIuTc8AgEQgDt8O3XdpMXJIGLn%2BN5xnGx3Ba1ZjbBhX4cRj5XGFZOU2IlJ%2BCR24Nyjmf2vE9y0YSk%2B4n4g06UhzygILwAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAUDEf%2B6ckd0sO%2F87TB9Xv84AAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAzr4Zb0Jp0d7gdQHZUCARCAO5T6mZk0WhzIum06heY8CvFuALBREC1Olra9GmwyS2wKnDQinmTKKnI13zP6STLYZ%2BD%2FjBTi4LzDJgLqAgAAAAAMAAAQAAAAAAAAAAAAAAAAAEf7wJtJ2mt7oP0Cu36nKd7%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADKUoDkFapNLaUA6VcXTCDckv%2BfVKjSA8Pt3mQQXkT9%2FwVmaQmWOq1eBKfllaNwe06nUW%2F%2BMvaiRkVlcHdTdqILKsGo%3D&product=jira&product=confluence) · [Follow the testing instructions](TESTING_INSTRUCTIONS.md)
+
+The guide includes the verified app controls, per-installation external-tool enablement, a tested OAuth client configuration and the four read-only tool calls. Use your own account, site and saved references; no author credentials, private API token or developer-only installation is required. Ordinary non-administrator access was not separately tested.
 
 ## Documentation
 
@@ -59,4 +61,4 @@ See [Testing instructions](TESTING_INSTRUCTIONS.md) for the example scenario; fi
 
 **Developer:** Jason Lin · **Contact:** jl8940548@gmail.com
 
-**Source and licensing:** This repository may be made publicly readable for the competition. Public visibility alone does not grant an open-source license. No license to reuse, modify, or distribute source code is granted unless an explicit license is added later.
+**Source and licensing:** This public repository currently contains contest documentation; application source code has not been published here. Public visibility alone does not grant an open-source license. No license to reuse, modify, or distribute application source code is granted unless an explicit license is added later.

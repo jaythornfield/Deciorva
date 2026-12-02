@@ -24,4 +24,4 @@ The ability to locate or erase information depends on what the installed app can
 
 ## Availability
 
-This support channel is provided for the Codegeist contest edition. No contractual response-time guarantee or paid support service is offered. Installation and testing instructions will be updated after the independent Sharing-link test.
+This support channel is provided for the Codegeist contest edition. No contractual response-time guarantee or paid support service is offered. See [Installation and testing instructions](TESTING_INSTRUCTIONS.md) for the independently verified production 2.1.0 installation and review workflow, including external-tool enablement and a tested OAuth configuration.
