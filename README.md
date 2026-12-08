@@ -1,64 +1,35 @@
 # Deciorva
 
-**Revisit a decision when the conditions change. Keep the delivery goal in view.**
+**Production 2.2.0** · Build `judge-a15dc9215375cfad`
 
-Deciorva is an Atlassian Forge decision-review workspace for project leads coordinating work across design, legal, operations, and other business functions. When a deadline moves, capacity becomes uncertain, or supporting evidence changes, Deciorva helps a team answer three practical questions:
+Deciorva helps teams compare ways to deliver work when deadlines, capacity or evidence change. Open the decision workspace in Jira to compare the choices, see which conditions each one meets and save the discussion for review.
 
-1. Does our previous decision still hold, and which condition changed the answer?
-2. What options remain feasible, uncertain, or infeasible?
-3. What would we need to adjust to preserve the same goal, and what would that adjustment cost?
+[Install through Atlassian](https://developer.atlassian.com/console/install/ad2f191b-2c9e-4ed7-88f8-9e6ba5a22864?signature=AYABeIohrGIptBLazFPfOPWa%2FKwAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBxLjCBWGB2ykUWizNSNTieQAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDPqh17N8pVVKuIWQfwIBEIA7cxEUxBx5vlozOONrNysc4rPyxs%2BL9YMOfyg5TZQQnYjy6JiEL9%2BNGkToXwThanochqyS6PRmqfvTVzsAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgHQDnGKU8pfwDude%2FNo8a1%2FAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMf5TAfSPU4gVIuTc8AgEQgDt8O3XdpMXJIGLn%2BN5xnGx3Ba1ZjbBhX4cRj5XGFZOU2IlJ%2BCR24Nyjmf2vE9y0YSk%2B4n4g06UhzygILwAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAUDEf%2B6ckd0sO%2F87TB9Xv84AAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAzr4Zb0Jp0d7gdQHZUCARCAO5T6mZk0WhzIum06heY8CvFuALBREC1Olra9GmwyS2wKnDQinmTKKnI13zP6STLYZ%2BD%2FjBTi4LzDJgLqAgAAAAAMAAAQAAAAAAAAAAAAAAAAAEf7wJtJ2mt7oP0Cu36nKd7%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADKUoDkFapNLaUA6VcXTCDckv%2BfVKjSA8Pt3mQQXkT9%2FwVmaQmWOq1eBKfllaNwe06nUW%2F%2BMvaiRkVlcHdTdqILKsGo%3D&product=jira&product=confluence) · [User guide — start here](USER_GUIDE.md) · [Testing instructions](TESTING_INSTRUCTIONS.md) · [Privacy](PRIVACY.md) · [Support](SUPPORT.md)
 
-It focuses on **one decision and one delivery goal** rather than becoming another general-purpose project-management system.
+## Compare choices as a deadline changes
 
-## The workflow
+Open **Jira → Apps → Your apps → Deciorva**. Start with **Demo data**, a 10-day deadline and 6 capacity units. Open **Full comparison (3 choices)**.
 
-**Select the goal and context → confirm inputs → compare options → change a condition → review the recalculation → consider bounded recovery paths → save and revisit a decision version.**
-
-| Capability | Why it matters |
-| --- | --- |
-| Feasibility checks | Hard constraints are evaluated before comparing preferences; known violations are distinct from missing evidence. |
-| Explainable changes | A condition-by-condition comparison shows why an option changed status or why a change made no difference. |
-| Bounded recovery paths | Suggested adjustments respect declared ranges and non-negotiable constraints, rather than silently relaxing the goal. |
-| Explicit trade-offs | Available capacity, estimated resource demand, timeline changes, and supported work impacts are distinguished. |
-| Versioned continuity | A saved decision and its provenance can be referenced across the supported Jira UI, Rovo, and external Atlassian MCP interfaces, subject to installation, authorization, and actual integration availability. |
-
-The business rules use deterministic calculation. Deciorva does not ask an AI model to fabricate resource numbers, override hard requirements, or declare an unknown fact to be zero.
-
-## Example: a launch deadline moves
-
-Imagine a cross-functional team preparing a campaign launch. The delivery objective is unchanged, but the deadline moves forward. The team compares three illustrative approaches:
-
-| Illustrative strategy | Estimated duration | Estimated resource requirement |
+| Choice | Estimated planning days | Required capacity |
 | --- | ---: | ---: |
-| Standard handoff | 8 planning days | 3 resource units |
-| Parallel review | 4 planning days | 5 resource units |
-| Specialist support | 2 planning days | 8 resource units |
+| Standard handoff | 8 | 3 |
+| Parallel review | 4 | 5 |
+| Specialist support | 2 | 8 |
 
-At a deadline of **10 planning days** and capacity of **6 units**, the standard approach is feasible and has the smallest resource requirement. When the deadline changes to **5 days**, standard handoff becomes infeasible while parallel review remains feasible under the stated inputs. If the deadline falls to **3 days** with capacity unchanged, no listed strategy is feasible. Two *permitted, illustrative* recovery routes are: **extend the deadline from 3 → 4 planning days** so parallel review can fit at 5 resource units, or **increase available capacity from 6 → 8 units** so the 2-day specialist option becomes feasible. The second change is an increase in **available capacity**, not a claim that switching strategies consumes only 2 more units. Each route remains conditional on the stated limits and estimates.
+With the default preference, Standard handoff is preferred at 10 days. At 5 days, only Parallel review fits. At 3 days with 6 available units, none fits. Extending the target from 3 to 4 days makes Parallel review feasible. Keeping the 3-day target and increasing available capacity from 6 to 8 makes Specialist support feasible. Specialist support requires 3 more units than Parallel review.
 
-These figures are **editable synthetic estimates**. They are not real staffing levels, actual Jira scheduling data, money, measured customer outcomes, or a scripted single-response demonstration.
+Edit a condition to see what changed in the comparison. Demo numbers are synthetic estimates. Missing evidence remains unknown and is never filled with zero. Deciorva saves discussions for review. People remain responsible for approval and execution.
 
-## Atlassian context and responsible use
+## Review the evidence and keep the discussion
 
-- **Jira and Confluence:** use permitted, selected source context for review. In the contest edition, business-source operations are read-only: the app does not automatically approve work or write business changes back to Jira or Confluence.
-- **Rovo and external Atlassian MCP:** authorized users can continue reviewing a saved decision version. In an independent production 2.1.0 installation, the Jira UI, Deciorva Rovo agent and external MCP client retrieved the same earlier version while a later version also existed. All four read-only MCP tools—`getContext`, `comparePlans`, `getPlan` and `getAudit`—were called successfully. Availability still depends on site services, permissions and client configuration.
-- **Facts versus assumptions:** user-entered estimates and scenario inputs are labeled as such. A title, summary, or an AI-generated explanation cannot prove an unprovided deadline, capacity, legal requirement, or owner.
-- **Human authority:** decision review and in-app version saving are not permission to execute changes in a customer's systems.
+Jira is required. A site administrator can connect Confluence during installation or later. **Connected sources** can read an authorized Jira issue and Confluence page within the current user's access. **Sources and evidence** distinguishes source facts, assumptions and estimates. The app leaves Jira and Confluence records unchanged.
 
-## Installation and testing
+Open **All history** to review a saved discussion. Use its complete reference to read the same earlier version in Jira, the Deciorva Rovo agent and an authorized external Atlassian MCP client. External access depends on site services, permissions and client readiness.
 
-**Production 2.1.0 passed independent installation and core-workflow acceptance on 2 December 2026.** A separate account, with no app developer-contributor role, installed Deciorva on its own Jira and Confluence site through the official Forge Sharing link. First-run initialization, dynamic reassessment, two saved versions, and exact-version continuation through Jira, Rovo and external MCP were verified.
+Continuing from a saved version opens an unsaved trial. Only eligible Demo data continuation drafts based on an already saved demo version, with no external source binding, can be restored by explicit choice in the same browser session, account and workspace within 30 minutes of the last eligible edit. Connected-sources drafts and fresh drafts without an eligible saved basis are not covered. [Draft recovery and its limits](TESTING_INSTRUCTIONS.md#recover-an-unsaved-trial)
 
-[Install Deciorva](https://developer.atlassian.com/console/install/ad2f191b-2c9e-4ed7-88f8-9e6ba5a22864?signature=AYABeIohrGIptBLazFPfOPWa%2FKwAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBxLjCBWGB2ykUWizNSNTieQAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDPqh17N8pVVKuIWQfwIBEIA7cxEUxBx5vlozOONrNysc4rPyxs%2BL9YMOfyg5TZQQnYjy6JiEL9%2BNGkToXwThanochqyS6PRmqfvTVzsAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgHQDnGKU8pfwDude%2FNo8a1%2FAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMf5TAfSPU4gVIuTc8AgEQgDt8O3XdpMXJIGLn%2BN5xnGx3Ba1ZjbBhX4cRj5XGFZOU2IlJ%2BCR24Nyjmf2vE9y0YSk%2B4n4g06UhzygILwAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAUDEf%2B6ckd0sO%2F87TB9Xv84AAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAzr4Zb0Jp0d7gdQHZUCARCAO5T6mZk0WhzIum06heY8CvFuALBREC1Olra9GmwyS2wKnDQinmTKKnI13zP6STLYZ%2BD%2FjBTi4LzDJgLqAgAAAAAMAAAQAAAAAAAAAAAAAAAAAEf7wJtJ2mt7oP0Cu36nKd7%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADKUoDkFapNLaUA6VcXTCDckv%2BfVKjSA8Pt3mQQXkT9%2FwVmaQmWOq1eBKfllaNwe06nUW%2F%2BMvaiRkVlcHdTdqILKsGo%3D&product=jira&product=confluence) · [Follow the testing instructions](TESTING_INSTRUCTIONS.md)
-
-The guide includes the verified app controls, per-installation external-tool enablement, a tested OAuth client configuration and the four read-only tool calls. Use your own account, site and saved references; no author credentials, private API token or developer-only installation is required. Ordinary non-administrator access was not separately tested.
-
-## Documentation
-
-- [Privacy policy](PRIVACY.md)
-- [Support and contact](SUPPORT.md)
-- [Testing instructions](TESTING_INSTRUCTIONS.md)
+[Project video](https://youtu.be/1923ZtZlCrE)
 
 **Developer:** Jason Lin · **Contact:** jl8940548@gmail.com
 
-**Source and licensing:** This public repository currently contains contest documentation; application source code has not been published here. Public visibility alone does not grant an open-source license. No license to reuse, modify, or distribute application source code is granted unless an explicit license is added later.
+This repository provides contest documentation. Application source code has not been published here. An explicit license would be required to reuse, modify or distribute that source. [Support](SUPPORT.md)
